@@ -16,7 +16,7 @@ ENV VITE_APP_NAME=${VITE_APP_NAME}
 RUN npm ci && npm run build
 
 # ---------- Stage 3: runtime (nginx + php-fpm) ----------
-FROM serversideup/php:8.3-fpm-nginx AS production
+FROM serversideup/php:8.4-fpm-nginx AS production
 
 USER root
 RUN install-php-extensions gd
