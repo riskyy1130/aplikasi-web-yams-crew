@@ -27,3 +27,7 @@ Homestead.yaml
 Thumbs.db
 
 /frontend/node_modules/
+/build
+/dist
+.env.hostinger
+.env.supabase

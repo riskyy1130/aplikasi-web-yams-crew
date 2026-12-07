@@ -1,12 +1,11 @@
 <?php
 
 $configuredFilesystemDisk = env('FILESYSTEM_DISK');
-$production = env('APP_ENV') === 'production';
 
-if ($production && ! in_array($configuredFilesystemDisk, ['r2', 's3'], true)) {
-    $configuredFilesystemDisk = 'r2';
-} else {
-    $configuredFilesystemDisk ??= 'local';
+if ($configuredFilesystemDisk === null) {
+    // Vercel tidak punya disk persisten, jadi default ke object storage.
+    // Hosting dengan disk lokal (mis. Hostinger) cukup set FILESYSTEM_DISK=local.
+    $configuredFilesystemDisk = env('VERCEL') ? 'r2' : 'local';
 }
 
 $externalFilesystemDisk = in_array($configuredFilesystemDisk, ['r2', 's3'], true)

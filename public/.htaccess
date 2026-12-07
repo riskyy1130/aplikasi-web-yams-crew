@@ -1,3 +1,10 @@
+# =============================================================================
+# .htaccess untuk document root Hostinger.
+#
+# Aplikasi berada di ../laravel (di luar public_html), jadi file .htaccess
+# ini cukup meneruskan semua request ke index.php.
+# =============================================================================
+
 <IfModule mod_rewrite.c>
     <IfModule mod_negotiation.c>
         Options -MultiViews -Indexes
@@ -23,3 +30,10 @@
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule ^ index.php [L]
 </IfModule>
+
+# Nonaktifkan directory listing
+Options -Indexes
+
+# Catatan: kode aplikasi berada di luar document root (../laravel), jadi
+# .env / vendor / storage tidak dapat diakses lewat web. Jangan blokir
+# ".well-known" karena dipakai untuk validasi SSL.
