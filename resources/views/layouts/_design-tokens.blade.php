@@ -1,3 +1,4 @@
+<link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -25,6 +26,54 @@
         font-family: var(--sp-font-sans);
         background-color: var(--sp-bg);
         color: var(--sp-ink);
+    }
+
+    .sip-input-wrap {
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+        border: 1px solid #E2E8F0;
+        border-radius: 0.75rem;
+        padding: 0.625rem 0.875rem;
+        background-color: #FFFFFF;
+        transition: all 150ms ease;
+    }
+
+    .sip-input-wrap:focus-within {
+        border-color: #2563EB;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+
+    .sip-input-wrap-error {
+        border-color: #DC2626;
+        background-color: rgba(254, 242, 242, 0.5);
+    }
+
+    .sip-input {
+        flex: 1 1 0%;
+        min-width: 0;
+        background: transparent;
+        font-size: 0.875rem;
+        color: #0F172A;
+        outline: none;
+    }
+
+    .sip-btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        background-color: #2563EB;
+        color: #FFFFFF;
+        font-weight: 600;
+        font-size: 0.875rem;
+        border-radius: 0.75rem;
+        transition: all 150ms ease;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    }
+
+    .sip-btn-primary:hover {
+        background-color: #1D4ED8;
     }
 
     dialog.sp-dialog:modal {
