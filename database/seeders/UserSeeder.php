@@ -14,7 +14,7 @@ class UserSeeder extends Seeder
             ['email' => 'admin@ruangkampus.test'],
             [
                 'name'        => 'Admin Sarpras Kampus',
-                'password'    => Hash::make('password'),
+                'password'    => Hash::make('12345678'),
                 'role'        => 'admin',
                 'roles'       => ['user', 'admin'],
                 'status_akun' => 'Admin Sarpras',
@@ -25,7 +25,7 @@ class UserSeeder extends Seeder
             ['email' => 'peminjam@ruangkampus.test'],
             [
                 'name'        => 'Mahasiswa Peminjam',
-                'password'    => Hash::make('password'),
+                'password'    => Hash::make('12345678'),
                 'role'        => 'mahasiswa',
                 'roles'       => ['user'],
                 'nim'         => '24051130001',
@@ -39,7 +39,7 @@ class UserSeeder extends Seeder
             ['email' => 'dosen@ruangkampus.test'],
             [
                 'name'        => 'Dosen Pengampu',
-                'password'    => Hash::make('password'),
+                'password'    => Hash::make('12345678'),
                 'role'        => 'dosen',
                 'roles'       => ['user'],
                 'nim'         => '198501012010121001',
@@ -53,7 +53,7 @@ class UserSeeder extends Seeder
             ['email' => 'staf@ruangkampus.test'],
             [
                 'name'        => 'Staf Akademik',
-                'password'    => Hash::make('password'),
+                'password'    => Hash::make('12345678'),
                 'role'        => 'staf',
                 'roles'       => ['user'],
                 'fakultas'    => 'Fakultas Teknik',
