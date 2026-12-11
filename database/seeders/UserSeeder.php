@@ -22,7 +22,7 @@ class UserSeeder extends Seeder
         );
 
         User::updateOrCreate(
-            ['email' => 'peminjam@ruangkampus.test'],
+            ['email' => 'mahasiswa@ruangkampus.test'],
             [
                 'name'        => 'Mahasiswa Peminjam',
                 'password'    => Hash::make('12345678'),
